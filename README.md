@@ -1,2 +1,2 @@
 # Capstone_3
-Here I am giving you a visual presentation about Emporium's sales and what we should focus on next quarter
+I will present a visual analysis of Emporium’s sales performance, highlighting key trends, top-selling books, and areas of success. I will also identify opportunities for improvement and discuss strategies we should prioritize next quarter to increase revenue, strengthen customer engagement, and drive business growth.
